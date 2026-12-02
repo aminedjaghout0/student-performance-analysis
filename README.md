@@ -56,6 +56,24 @@ Result: **357 clean Math records** (395 − 38).
 final exam, so predicting `G3` from them is a legitimate forecasting
 scenario, not target leakage.
 
+## Key findings (EDA, Phase 4)
+
+Computed on the 357 clean Mathematics records (`python -m src.exploratory_analysis`):
+
+- **Final grades** average **11.5/20** (median 11); **74 %** of students pass (G3 ≥ 10).
+- **Previous grades dominate**: G2 correlates at **r = 0.97** and G1 at **r = 0.89** with G3 —
+  prior academic performance is by far the strongest signal (by design, see the leakage note above).
+- **Past failures** are the strongest non-grade predictor (**r = −0.29**), followed by
+  **absences** (−0.21) and **mother's education** (+0.19).
+- **Extra educational support** (`schoolsup`) flags students at risk: supported students average
+  **9.6/20 vs 11.8** for the rest.
+- **Parents' occupation** matters: children of fathers working in **health (12.9)** or
+  **services (12.1)** average higher grades than children of fathers at home (10.8);
+  fathers who are **teachers** show the highest mean (13.4).
+
+Regenerate the six standard charts with `python -m src.visualization`
+(see `results/visualizations/`).
+
 ## Planned objectives
 
 - Analyse students' academic performance using the
@@ -74,8 +92,8 @@ scenario, not target leakage.
 | 1 | Environment setup & repository structure | ✅ In progress |
 | 2 | Dataset acquisition & inspection | ✅ Complete |
 | 3 | Data cleaning & preprocessing | ✅ Complete |
-| 4 | Exploratory Data Analysis | ⬜ Not started |
-| 5 | Data visualisation | ⬜ Not started |
+| 4 | Exploratory Data Analysis | ✅ Complete |
+| 5 | Data visualisation | ✅ Complete |
 | 6 | Machine-learning model development | ⬜ Not started |
 | 7 | Model evaluation & feature importance | ⬜ Not started |
 | 8 | Interactive Streamlit dashboard | ⬜ Not started |
