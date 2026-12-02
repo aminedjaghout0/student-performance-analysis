@@ -124,7 +124,7 @@ student-performance-analysis/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/student-performance-analysis.git
+git clone https://github.com/aminedjaghout0/student-performance-analysis.git
 cd student-performance-analysis
 
 # 2. Create and activate a virtual environment
@@ -140,6 +140,6 @@ pip install -r requirements.txt
 
 ## Author
 
-**Your Name** — Computer Science student building a portfolio in
-Data Science and Machine Learning.
-<!-- TODO: add GitHub profile link and contact information. -->
+**Mohamed Amin Djaghout** — Computer Science student @ University of Guelma, building a portfolio in Data Science and Machine Learning.
+
+📧 aminedjaghout0@gmail.com · 🔗 [github.com/aminedjaghout0](https://github.com/aminedjaghout0)
